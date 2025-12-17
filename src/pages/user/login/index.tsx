@@ -163,7 +163,7 @@ const Login: React.FC = () => {
             minWidth: 280,
             maxWidth: '75vw',
           }}
-          logo={<img alt="logo" src="/logo.svg" />}
+          logo={<img alt="logo" src="/logo.png" />}
           title="中瑞富盛管理系统"
           subTitle="北京中瑞富盛科技有限公司"
           initialValues={{
